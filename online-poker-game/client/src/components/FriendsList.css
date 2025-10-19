@@ -1,0 +1,33 @@
+.friends-list-container h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.friend-item {
+  cursor: pointer;
+}
+
+.friend-item:hover {
+  background-color: #f0f0f0;
+}
+
+.item-actions button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.item-actions .accept { background-color: #4CAF50; }
+.item-actions .decline { background-color: #f44336; }

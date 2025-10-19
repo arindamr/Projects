@@ -1,0 +1,38 @@
+.add-friend-container {
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.add-friend-container h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.add-friend-form {
+  display: flex;
+  gap: 10px;
+}
+
+.add-friend-form input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.add-friend-form button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2196F3;
+  color: white;
+  cursor: pointer;
+}
+
+.add-friend-message {
+  margin-top: 10px;
+  text-align: center;
+  color: #4CAF50;
+}

@@ -1,0 +1,84 @@
+.lobby-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.lobby-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.lobby-header h2 {
+  margin: 0;
+}
+
+.friends-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff9800;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.create-game-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-game-section input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+.create-game-section button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.game-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.game-list-item:last-child {
+  border-bottom: none;
+}
+
+.game-list-item span {
+  font-size: 1.1em;
+}
+
+.game-list-item button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2196F3;
+  color: white;
+  cursor: pointer;
+}
+
+.game-list-item button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

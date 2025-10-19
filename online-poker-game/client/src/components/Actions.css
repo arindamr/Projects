@@ -1,0 +1,61 @@
+.actions-container {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.actions-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.action-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+.action-button.fold { background-color: #f44336; } /* Red */
+.action-button.check { background-color: #4CAF50; } /* Green */
+.action-button.call { background-color: #ff9800; } /* Orange */
+.action-button.raise { background-color: #2196F3; } /* Blue */
+
+.actions-bet-slider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bet-slider {
+  flex-grow: 1;
+}
+
+.bet-amount-input {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.bet-amount-input span {
+  color: black;
+  margin-right: 5px;
+}
+
+.bet-amount-input input {
+  width: 60px;
+  border: none;
+  outline: none;
+  font-size: 1em;
+}
